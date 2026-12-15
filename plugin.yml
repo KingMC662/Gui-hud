@@ -1,0 +1,8 @@
+name: ForzaHud
+main: id.forza.hud.ForzaHud
+version: 1.0
+api-version: '1.21'
+commands:
+  rtp:
+    description: Buka menu Random Teleport
+    aliases: [randomtp]

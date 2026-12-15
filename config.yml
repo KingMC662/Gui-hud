@@ -1,0 +1,9 @@
+server-ip: tbrksmp.xyz
+title: "&c&lTBRK&f&lSMP"
+# world = nama world arena, radius = jarak acak teleport
+biomes:
+  plains:    {name: "&aPlains",       world: "arena_plains",   material: GRASS_BLOCK,  radius: 500}
+  badlands:  {name: "&6Badlands",     world: "arena_badlands", material: TERRACOTTA,   radius: 500}
+  mushroom:  {name: "&dMushroom",     world: "arena_mushroom", material: MYCELIUM,     radius: 500}
+  snowy:     {name: "&bSnowy Fields", world: "arena_snowy",    material: SNOW_BLOCK,   radius: 500}
+  desert:    {name: "&eDesert",       world: "arena_desert",   material: SAND,         radius: 500}
